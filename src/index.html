@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>the-last-light</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #07080a; overflow: hidden; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #hud {
+      position: fixed; top: 12px; left: 12px; color: #e5e7eb;
+      font-family: system-ui, sans-serif; font-size: 14px;
+      background: rgba(0, 0, 0, 0.55); padding: 8px 12px; border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div id="hud">Battery: <span id="bat">100</span>% | Drag to move | Double-tap to toggle light</div>
+  <canvas id="game"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
