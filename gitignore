@@ -1,0 +1,14 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Build / cache folders (update for your engine)
+Temp/
+Library/
+Binaries/
+Intermediate/
+.godot/
+node_modules/
+dist/
